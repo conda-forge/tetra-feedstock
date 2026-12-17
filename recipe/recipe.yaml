@@ -2,7 +2,7 @@ schema_version: 1
 
 context:
   name: tetra
-  version: "0.9.2"
+  version: "0.10.2"
   python_min: '3.13'
 
 package:
@@ -11,7 +11,7 @@ package:
 
 source:
   url: https://pypi.org/packages/source/${{ name[0] }}/${{ name }}/tetra-${{ version }}.tar.gz
-  sha256: b9a4a95dcb5159ec15339a87a4034125411a6b52a59ec50fb17878d2225359ab
+  sha256: bd0caa704bf1cab84d234bb938f041950b17ed38dcb626a08ba6cf6a21a58f8e
 
 build:
   number: 0
@@ -36,7 +36,9 @@ tests:
       imports:
         - tetra
       pip_check: true
-      python_version: ${{ python_min }}.*
+      python_version:
+        - ${{ python_min }}.*
+        - "*"
 
 about:
   summary: Full stack component framework for Django using Alpine.js
