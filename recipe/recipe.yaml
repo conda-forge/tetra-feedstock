@@ -2,7 +2,7 @@ schema_version: 1
 
 context:
   name: tetra
-  version: "0.10.2"
+  version: "0.10.3"
   python_min: '3.13'
 
 package:
@@ -11,7 +11,7 @@ package:
 
 source:
   url: https://pypi.org/packages/source/${{ name[0] }}/${{ name }}/tetra-${{ version }}.tar.gz
-  sha256: bd0caa704bf1cab84d234bb938f041950b17ed38dcb626a08ba6cf6a21a58f8e
+  sha256: 6e4c5ec56f09e34392a48b52f2094be25782fa474e62739da8cd63df6062a65b
 
 build:
   number: 0
